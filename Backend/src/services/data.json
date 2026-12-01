@@ -1,0 +1,145 @@
+
+{
+  "success": true,
+  "data": {
+    "matchScore": 78,
+    "title": "Full-Stack Software Engineer",
+    "technicalQuestions": [
+      {
+        "question": "How do you handle asynchronous operations and error management in Node.js and Express?",
+        "intention": "Assess the candidate's understanding of asynchronous JavaScript, promises, async/await patterns, and proper error-handling middleware in Express.",
+        "answer": "Explain the use of async/await along with try/catch blocks for handling asynchronous code. Mention how Express handles asynchronous errors by passing errors to the next() function or using custom error-handling middleware. Provide a brief example of a centralized error-handling middleware function."
+      },
+      {
+        "question": "Can you explain how JSON Web Tokens (JWT) work for authentication and how you handle token security in a full-stack application?",
+        "intention": "Evaluate the candidate's practical knowledge of JWT-based authentication, authorization workflows, and web security best practices.",
+        "answer": "Describe the token generation process upon successful login using a secret key and expiration time. Explain how the client stores the token (e.g., in secure cookies or local storage) and sends it via the Authorization header for protected routes. Discuss security considerations such as token expiration, HTTPS usage, and password hashing with bcrypt."
+      },
+      {
+        "question": "How do you design database schemas and handle relationships using MongoDB and Mongoose?",
+        "intention": "Determine the candidate's proficiency in MongoDB data modeling, schema definition, and referencing versus embedding documents.",
+        "answer": "Explain how Mongoose schemas provide structure and validation for documents. Discuss the trade-offs between embedding subdocuments versus referencing documents using ObjectIds. Mention the use of population when querying related data."
+      },
+      {
+        "question": "What strategies do you use for component-based architecture and state management in React.js?",
+        "intention": "Assess the candidate's practical experience with React component structure, props, hooks, and state management tools like Redux Toolkit.",
+        "answer": "Discuss breaking down UI into reusable, modular components. Explain the difference between local component state (using useState) and global state (using Redux Toolkit or Context API). Highlight the importance of proper hook usage and avoiding unnecessary re-renders."
+      },
+      {
+        "question": "How would you approach writing unit and integration tests for an Express backend or React component?",
+        "intention": "Gauge the candidate's familiarity with testing practices, frameworks, and methodologies required by the job description.",
+        "answer": "Acknowledge the use of testing frameworks like Jest or Vitest. Explain the concept of unit testing individual functions or components in isolation and integration testing for API endpoints or component interactions. Discuss mocking external dependencies and database connections during testing."
+      },
+      {
+        "question": "Can you describe a situation where you optimized the performance of a web application or API query?",
+        "intention": "Evaluate the candidate's problem-solving skills and practical experience in identifying and resolving performance bottlenecks.",
+        "answer": "Mention analyzing database queries and adding appropriate indexes to improve response times. Discuss reducing unnecessary network requests or frontend re-renders. Explain how you measured the improvement using tools like Postman or browser developer tools."
+      }
+    ],
+    "behavioralQuestions": [
+      {
+        "question": "Can you describe a time when you had to learn a new technology or tool quickly to complete a project?",
+        "intention": "Evaluate the candidate's adaptability, curiosity, and approach to continuous learning.",
+        "answer": "Use the STAR method. Describe the situation where a new tool was needed, the specific tasks involved in getting up to speed, the actions taken (such as reading documentation or building a prototype), and the successful result or project outcome."
+      },
+      {
+        "question": "Tell me about a time when you encountered a difficult bug or technical obstacle in a project. How did you troubleshoot and resolve it?",
+        "intention": "Assess the candidate's problem-solving methodology, persistence, and debugging skills.",
+        "answer": "Apply the STAR method. Outline the specific issue encountered in a project, your step-by-step troubleshooting process (such as using logs, Postman, or debugging tools), the solution implemented, and what you learned from the experience."
+      },
+      {
+        "question": "How do you handle collaboration and version control conflicts when working with a team using Git and GitHub?",
+        "intention": "Evaluate the candidate's teamwork, communication, and practical workflow practices with version control.",
+        "answer": "Use the STAR method. Explain a scenario involving feature branches, pull requests, or merge conflicts. Detail your communication approach with team members, how you resolved the conflict, and the resulting collaborative workflow."
+      },
+      {
+        "question": "Describe a project where you balanced multiple requirements or tight deadlines. How did you prioritize your tasks?",
+        "intention": "Assess the candidate's organizational skills, ownership, and ability to deliver functional features under constraints.",
+        "answer": "Structure your response using the STAR method. Identify the project requirements, your action plan for breaking down tasks into smaller deliverables, the reasoning behind your prioritization, and the final result achieved."
+      }
+    ],
+    "skillGaps": [
+      {
+        "skill": "Automated Testing (Jest / Vitest)",
+        "severity": "high"
+      },
+      {
+        "skill": "TypeScript",
+        "severity": "medium"
+      },
+      {
+        "skill": "Docker and CI/CD Pipelines",
+        "severity": "medium"
+      },
+      {
+        "skill": "Cloud Platforms (AWS / Vercel / Azure)",
+        "severity": "low"
+      }
+    ],
+    "preparationPlan": [
+      {
+        "day": 1,
+        "focus": "Automated Testing Fundamentals",
+        "tasks": [
+          "Set up Jest in a sample Node.js and Express project.",
+          "Write unit tests for utility functions and API service logic.",
+          "Practice mocking database calls and testing Express route handlers."
+        ]
+      },
+      {
+        "day": 2,
+        "focus": "React Component Testing",
+        "tasks": [
+          "Learn React Testing Library basics and user-event simulation.",
+          "Write unit tests for a form component or job listing component from previous projects.",
+          "Test component rendering, user interactions, and prop changes."
+        ]
+      },
+      {
+        "day": 3,
+        "focus": "TypeScript Integration",
+        "tasks": [
+          "Review TypeScript basics, interfaces, types, and generics.",
+          "Convert a small JavaScript module or React component from a past project into TypeScript.",
+          "Practice typing Express request and response objects."
+        ]
+      },
+      {
+        "day": 4,
+        "focus": "Containerization with Docker",
+        "tasks": [
+          "Understand Docker concepts, images, containers, and Dockerfiles.",
+          "Write a Dockerfile for a Node.js and Express application.",
+          "Use Docker Compose to run a Node application alongside a MongoDB container locally."
+        ]
+      },
+      {
+        "day": 5,
+        "focus": "CI/CD and Deployment Basics",
+        "tasks": [
+          "Explore basic CI/CD pipeline concepts using GitHub Actions.",
+          "Create a simple workflow YAML file to run tests automatically on push.",
+          "Review deployment workflows on platforms like Vercel or render-style cloud services."
+        ]
+      },
+      {
+        "day": 6,
+        "focus": "Technical Interview Practice",
+        "tasks": [
+          "Review the technical and behavioral question outlines in this report.",
+          "Practice explaining system architecture decisions and API design choices out loud.",
+          "Do a mock coding and debugging review for asynchronous JavaScript scenarios."
+        ]
+      },
+      {
+        "day": 7,
+        "focus": "Final Review and Project Polish",
+        "tasks": [
+          "Review resume projects and prepare concise talking points highlighting measurable contributions.",
+          "Refine code cleanliness, error handling, and documentation in GitHub repositories.",
+          "Conduct a final timed self-assessment covering testing, TypeScript, and backend fundamentals."
+        ]
+      }
+    ]
+  }
+}
